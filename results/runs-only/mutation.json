@@ -1,0 +1,1046 @@
+{
+  "files": {
+    "src/retry.ts": {
+      "language": "typescript",
+      "mutants": [
+        {
+          "id": "1",
+          "mutatorName": "BlockStatement",
+          "replacement": "{}",
+          "statusReason": "expected undefined to be defined",
+          "status": "Killed",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 1.0826250000000073,
+          "killedBy": [
+            "0"
+          ],
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 2,
+              "line": 13
+            },
+            "start": {
+              "column": 54,
+              "line": 10
+            }
+          }
+        },
+        {
+          "id": "2",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "true",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7358339999999544,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 39,
+              "line": 11
+            },
+            "start": {
+              "column": 7,
+              "line": 11
+            }
+          }
+        },
+        {
+          "id": "3",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "false",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7308750000000259,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 39,
+              "line": 11
+            },
+            "start": {
+              "column": 7,
+              "line": 11
+            }
+          }
+        },
+        {
+          "id": "5",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "false",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7403749999999718,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 21,
+              "line": 11
+            },
+            "start": {
+              "column": 7,
+              "line": 11
+            }
+          }
+        },
+        {
+          "id": "4",
+          "mutatorName": "LogicalOperator",
+          "replacement": "status === 408 && status === 429",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.8602500000000077,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 39,
+              "line": 11
+            },
+            "start": {
+              "column": 7,
+              "line": 11
+            }
+          }
+        },
+        {
+          "id": "6",
+          "mutatorName": "EqualityOperator",
+          "replacement": "status !== 408",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7502500000000509,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 21,
+              "line": 11
+            },
+            "start": {
+              "column": 7,
+              "line": 11
+            }
+          }
+        },
+        {
+          "id": "8",
+          "mutatorName": "EqualityOperator",
+          "replacement": "status !== 429",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7187079999999924,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 39,
+              "line": 11
+            },
+            "start": {
+              "column": 25,
+              "line": 11
+            }
+          }
+        },
+        {
+          "id": "7",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "false",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.8251669999999649,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 39,
+              "line": 11
+            },
+            "start": {
+              "column": 25,
+              "line": 11
+            }
+          }
+        },
+        {
+          "id": "9",
+          "mutatorName": "BooleanLiteral",
+          "replacement": "false",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 0.6004580000000033,
+          "coveredBy": [
+            "0"
+          ],
+          "location": {
+            "end": {
+              "column": 52,
+              "line": 11
+            },
+            "start": {
+              "column": 48,
+              "line": 11
+            }
+          }
+        },
+        {
+          "id": "10",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "true",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7027080000000296,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 57,
+              "line": 12
+            },
+            "start": {
+              "column": 10,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "11",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "false",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.6883750000000077,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 57,
+              "line": 12
+            },
+            "start": {
+              "column": 10,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "12",
+          "mutatorName": "LogicalOperator",
+          "replacement": "status >= 500 && status < 600 || status !== 501",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7743330000000697,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 57,
+              "line": 12
+            },
+            "start": {
+              "column": 10,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "13",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "true",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7704580000000192,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 39,
+              "line": 12
+            },
+            "start": {
+              "column": 10,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "14",
+          "mutatorName": "LogicalOperator",
+          "replacement": "status >= 500 || status < 600",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7459989999999834,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 39,
+              "line": 12
+            },
+            "start": {
+              "column": 10,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "17",
+          "mutatorName": "EqualityOperator",
+          "replacement": "status < 500",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.948208000000136,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 23,
+              "line": 12
+            },
+            "start": {
+              "column": 10,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "16",
+          "mutatorName": "EqualityOperator",
+          "replacement": "status > 500",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7271669999999517,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 23,
+              "line": 12
+            },
+            "start": {
+              "column": 10,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "15",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "true",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7385839999999462,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 23,
+              "line": 12
+            },
+            "start": {
+              "column": 10,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "18",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "true",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.725123999999937,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 39,
+              "line": 12
+            },
+            "start": {
+              "column": 27,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "19",
+          "mutatorName": "EqualityOperator",
+          "replacement": "status <= 600",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.8268749999999727,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 39,
+              "line": 12
+            },
+            "start": {
+              "column": 27,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "20",
+          "mutatorName": "EqualityOperator",
+          "replacement": "status >= 600",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7545000000000073,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 39,
+              "line": 12
+            },
+            "start": {
+              "column": 27,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "22",
+          "mutatorName": "EqualityOperator",
+          "replacement": "status === 501",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.8416250000000218,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 57,
+              "line": 12
+            },
+            "start": {
+              "column": 43,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "21",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "true",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7804579999999532,
+          "coveredBy": [
+            "0",
+            "1"
+          ],
+          "location": {
+            "end": {
+              "column": 57,
+              "line": 12
+            },
+            "start": {
+              "column": 43,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "24",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "true",
+          "statusReason": "attempt must be between 1 and 5, got 1",
+          "status": "Killed",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 1.1600409999999783,
+          "killedBy": [
+            "2"
+          ],
+          "coveredBy": [
+            "2",
+            "3"
+          ],
+          "location": {
+            "end": {
+              "column": 51,
+              "line": 17
+            },
+            "start": {
+              "column": 7,
+              "line": 17
+            }
+          }
+        },
+        {
+          "id": "23",
+          "mutatorName": "BlockStatement",
+          "replacement": "{}",
+          "statusReason": "expected undefined to be defined",
+          "status": "Killed",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 1.0437500000000455,
+          "killedBy": [
+            "2"
+          ],
+          "coveredBy": [
+            "2",
+            "3"
+          ],
+          "location": {
+            "end": {
+              "column": 2,
+              "line": 21
+            },
+            "start": {
+              "column": 87,
+              "line": 16
+            }
+          }
+        },
+        {
+          "id": "25",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "false",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 1.820165999999972,
+          "coveredBy": [
+            "2",
+            "3"
+          ],
+          "location": {
+            "end": {
+              "column": 51,
+              "line": 17
+            },
+            "start": {
+              "column": 7,
+              "line": 17
+            }
+          }
+        },
+        {
+          "id": "26",
+          "mutatorName": "LogicalOperator",
+          "replacement": "attempt < 1 && attempt > options.maxAttempts",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 1.2119580000000383,
+          "coveredBy": [
+            "2",
+            "3"
+          ],
+          "location": {
+            "end": {
+              "column": 51,
+              "line": 17
+            },
+            "start": {
+              "column": 7,
+              "line": 17
+            }
+          }
+        },
+        {
+          "id": "27",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "false",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 2,
+          "duration": 0.7628750000000082,
+          "coveredBy": [
+            "2",
+            "3"
+          ],
+          "location": {
+            "end": {
+              "column": 18,
+              "line": 17
+            },
+            "start": {
+              "column": 7,
+              "line": 17
+            }
+          }
+        },
+        {
+          "id": "28",
+          "mutatorName": "EqualityOperator",
+          "replacement": "attempt <= 1",
+          "statusReason": "attempt must be between 1 and 5, got 1",
+          "status": "Killed",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 1.2343329999999924,
+          "killedBy": [
+            "2"
+          ],
+          "coveredBy": [
+            "2",
+            "3"
+          ],
+          "location": {
+            "end": {
+              "column": 18,
+              "line": 17
+            },
+            "start": {
+              "column": 7,
+              "line": 17
+            }
+          }
+        },
+        {
+          "id": "29",
+          "mutatorName": "EqualityOperator",
+          "replacement": "attempt >= 1",
+          "statusReason": "attempt must be between 1 and 5, got 1",
+          "status": "Killed",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 1.113917000000015,
+          "killedBy": [
+            "2"
+          ],
+          "coveredBy": [
+            "2",
+            "3"
+          ],
+          "location": {
+            "end": {
+              "column": 18,
+              "line": 17
+            },
+            "start": {
+              "column": 7,
+              "line": 17
+            }
+          }
+        },
+        {
+          "id": "30",
+          "mutatorName": "ConditionalExpression",
+          "replacement": "false",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 0.6879160000000866,
+          "coveredBy": [
+            "2"
+          ],
+          "location": {
+            "end": {
+              "column": 51,
+              "line": 17
+            },
+            "start": {
+              "column": 22,
+              "line": 17
+            }
+          }
+        },
+        {
+          "id": "31",
+          "mutatorName": "EqualityOperator",
+          "replacement": "attempt >= options.maxAttempts",
+          "statusReason": "attempt must be between 1 and 5, got 5",
+          "status": "Killed",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 1.191000000000031,
+          "killedBy": [
+            "2"
+          ],
+          "coveredBy": [
+            "2"
+          ],
+          "location": {
+            "end": {
+              "column": 51,
+              "line": 17
+            },
+            "start": {
+              "column": 22,
+              "line": 17
+            }
+          }
+        },
+        {
+          "id": "35",
+          "mutatorName": "StringLiteral",
+          "replacement": "``",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 0.8653750000000855,
+          "coveredBy": [
+            "3"
+          ],
+          "location": {
+            "end": {
+              "column": 96,
+              "line": 18
+            },
+            "start": {
+              "column": 26,
+              "line": 18
+            }
+          }
+        },
+        {
+          "id": "32",
+          "mutatorName": "EqualityOperator",
+          "replacement": "attempt <= options.maxAttempts",
+          "statusReason": "attempt must be between 1 and 5, got 1",
+          "status": "Killed",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 1.1305409999999938,
+          "killedBy": [
+            "2"
+          ],
+          "coveredBy": [
+            "2"
+          ],
+          "location": {
+            "end": {
+              "column": 51,
+              "line": 17
+            },
+            "start": {
+              "column": 22,
+              "line": 17
+            }
+          }
+        },
+        {
+          "id": "33",
+          "mutatorName": "BlockStatement",
+          "replacement": "{}",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 0.8224579999999833,
+          "coveredBy": [
+            "3"
+          ],
+          "location": {
+            "end": {
+              "column": 4,
+              "line": 19
+            },
+            "start": {
+              "column": 53,
+              "line": 17
+            }
+          }
+        },
+        {
+          "id": "36",
+          "mutatorName": "MethodExpression",
+          "replacement": "Math.max(options.baseMs * 2 ** (attempt - 1), options.maxMs)",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 0.642667000000074,
+          "coveredBy": [
+            "2"
+          ],
+          "location": {
+            "end": {
+              "column": 70,
+              "line": 20
+            },
+            "start": {
+              "column": 10,
+              "line": 20
+            }
+          }
+        },
+        {
+          "id": "0",
+          "mutatorName": "ObjectLiteral",
+          "replacement": "{}",
+          "status": "Survived",
+          "static": true,
+          "testsCompleted": 4,
+          "duration": 2.8367490000000544,
+          "coveredBy": [],
+          "location": {
+            "end": {
+              "column": 83,
+              "line": 7
+            },
+            "start": {
+              "column": 39,
+              "line": 7
+            }
+          }
+        },
+        {
+          "id": "38",
+          "mutatorName": "ArithmeticOperator",
+          "replacement": "attempt + 1",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 0.7593749999999773,
+          "coveredBy": [
+            "2"
+          ],
+          "location": {
+            "end": {
+              "column": 53,
+              "line": 20
+            },
+            "start": {
+              "column": 42,
+              "line": 20
+            }
+          }
+        },
+        {
+          "id": "37",
+          "mutatorName": "ArithmeticOperator",
+          "replacement": "options.baseMs / 2 ** (attempt - 1)",
+          "status": "Survived",
+          "static": false,
+          "testsCompleted": 1,
+          "duration": 0.63737500000002,
+          "coveredBy": [
+            "2"
+          ],
+          "location": {
+            "end": {
+              "column": 54,
+              "line": 20
+            },
+            "start": {
+              "column": 19,
+              "line": 20
+            }
+          }
+        }
+      ],
+      "source": "export interface RetryOptions {\n  baseMs: number;\n  maxMs: number;\n  maxAttempts: number;\n}\n\nexport const DEFAULTS: RetryOptions = { baseMs: 100, maxMs: 2000, maxAttempts: 5 };\n\n// 408 and 429 are worth another try; so is a 5xx, except 501 (the server will never support the request)\nexport function shouldRetry(status: number): boolean {\n  if (status === 408 || status === 429) return true;\n  return status >= 500 && status < 600 && status !== 501;\n}\n\n// Exponential backoff: baseMs, 2 x baseMs, 4 x baseMs ... capped at maxMs\nexport function retryDelay(attempt: number, options: RetryOptions = DEFAULTS): number {\n  if (attempt < 1 || attempt > options.maxAttempts) {\n    throw new RangeError(`attempt must be between 1 and ${options.maxAttempts}, got ${attempt}`);\n  }\n  return Math.min(options.baseMs * 2 ** (attempt - 1), options.maxMs);\n}\n"
+    }
+  },
+  "schemaVersion": "1.0",
+  "thresholds": {
+    "high": 80,
+    "low": 60,
+    "break": null
+  },
+  "testFiles": {
+    "tests/runs-only/retry.test.ts": {
+      "tests": [
+        {
+          "id": "0",
+          "name": "shouldRetry > handles retryable statuses",
+          "location": {
+            "start": {
+              "column": 3,
+              "line": 6
+            }
+          }
+        },
+        {
+          "id": "1",
+          "name": "shouldRetry > handles statuses that are not retryable",
+          "location": {
+            "start": {
+              "column": 3,
+              "line": 12
+            }
+          }
+        },
+        {
+          "id": "2",
+          "name": "retryDelay > returns a delay",
+          "location": {
+            "start": {
+              "column": 3,
+              "line": 20
+            }
+          }
+        },
+        {
+          "id": "3",
+          "name": "retryDelay > handles an attempt out of range",
+          "location": {
+            "start": {
+              "column": 3,
+              "line": 26
+            }
+          }
+        }
+      ],
+      "source": "import { describe, expect, it } from 'vitest';\nimport { retryDelay, shouldRetry } from '../../src/retry';\n\n// Calls every line and branch. Checks only that something came back.\ndescribe('shouldRetry', () => {\n  it('handles retryable statuses', () => {\n    expect(shouldRetry(408)).toBeDefined();\n    expect(shouldRetry(429)).toBeDefined();\n    expect(shouldRetry(503)).toBeDefined();\n  });\n\n  it('handles statuses that are not retryable', () => {\n    expect(shouldRetry(404)).toBeDefined();\n    expect(shouldRetry(501)).toBeDefined();\n    expect(shouldRetry(600)).toBeDefined();\n  });\n});\n\ndescribe('retryDelay', () => {\n  it('returns a delay', () => {\n    expect(retryDelay(1)).toBeDefined();\n    expect(retryDelay(5)).toBeDefined();\n    expect(retryDelay(3, { baseMs: 50, maxMs: 1000, maxAttempts: 3 })).toBeDefined();\n  });\n\n  it('handles an attempt out of range', () => {\n    try {\n      retryDelay(0);\n    } catch (error) {\n      expect(error).toBeDefined();\n    }\n  });\n});\n"
+    }
+  },
+  "projectRoot": ".",
+  "config": {
+    "testRunner": "vitest",
+    "mutate": [
+      "src/**/*.ts"
+    ],
+    "coverageAnalysis": "perTest",
+    "reporters": [
+      "clear-text",
+      "json",
+      "html"
+    ],
+    "jsonReporter": {
+      "fileName": "reports/runs-only/mutation.json"
+    },
+    "htmlReporter": {
+      "fileName": "reports/runs-only/mutation.html"
+    },
+    "allowConsoleColors": true,
+    "checkers": [],
+    "checkerNodeArgs": [],
+    "commandRunner": {
+      "command": "npm test"
+    },
+    "clearTextReporter": {
+      "allowColor": true,
+      "allowEmojis": false,
+      "logTests": true,
+      "maxTestsToLog": 3,
+      "reportTests": true,
+      "reportMutants": true,
+      "reportScoreTable": true,
+      "skipFull": false
+    },
+    "dashboard": {
+      "baseUrl": "https://dashboard.stryker-mutator.io/api/reports",
+      "reportType": "full"
+    },
+    "dryRunOnly": false,
+    "eventReporter": {
+      "baseDir": "reports/mutation/events"
+    },
+    "ignorePatterns": [],
+    "ignoreStatic": false,
+    "incremental": false,
+    "incrementalFile": "reports/stryker-incremental.json",
+    "force": false,
+    "fileLogLevel": "off",
+    "inPlace": false,
+    "logLevel": "info",
+    "maxConcurrentTestRunners": 9007199254740991,
+    "maxTestRunnerReuse": 0,
+    "mutator": {
+      "plugins": null,
+      "excludedMutations": []
+    },
+    "plugins": [
+      "@stryker-mutator/*"
+    ],
+    "appendPlugins": [],
+    "disableTypeChecks": true,
+    "symlinkNodeModules": true,
+    "tempDirName": ".stryker-tmp",
+    "cleanTempDir": true,
+    "testRunnerNodeArgs": [],
+    "thresholds": {
+      "high": 80,
+      "low": 60,
+      "break": null
+    },
+    "timeoutFactor": 1.5,
+    "timeoutMS": 5000,
+    "dryRunTimeoutMinutes": 5,
+    "tsconfigFile": "tsconfig.json",
+    "warnings": true,
+    "disableBail": false,
+    "allowEmpty": false,
+    "ignorers": [],
+    "testFiles": [],
+    "vitest": {
+      "related": true,
+      "pool": "threads"
+    }
+  },
+  "framework": {
+    "name": "StrykerJS",
+    "version": "10.1.1",
+    "branding": {
+      "homepageUrl": "https://stryker-mutator.io",
+      "imageUrl": "data:image/svg+xml;utf8,%3Csvg viewBox='0 0 1458 1458' xmlns='http://www.w3.org/2000/svg' fill-rule='evenodd' clip-rule='evenodd' stroke-linejoin='round' stroke-miterlimit='2'%3E%3Cpath fill='none' d='M0 0h1458v1458H0z'/%3E%3CclipPath id='a'%3E%3Cpath d='M0 0h1458v1458H0z'/%3E%3C/clipPath%3E%3Cg clip-path='url(%23a)'%3E%3Cpath d='M1458 729c0 402.655-326.345 729-729 729S0 1131.655 0 729C0 326.445 326.345 0 729 0s729 326.345 729 729' fill='%23e74c3c' fill-rule='nonzero'/%3E%3Cpath d='M778.349 1456.15L576.6 1254.401l233-105 85-78.668v-64.332l-257-257-44-187-50-208 251.806-82.793L1076.6 389.401l380.14 379.15c-19.681 367.728-311.914 663.049-678.391 687.599z' fill-opacity='.3'/%3E%3Cpath d='M753.4 329.503c41.79 0 74.579 7.83 97.925 25.444 23.571 18.015 41.69 43.956 55.167 77.097l11.662 28.679 165.733-58.183-14.137-32.13c-26.688-60.655-64.896-108.61-114.191-144.011-49.329-35.423-117.458-54.302-204.859-54.302-50.78 0-95.646 7.376-134.767 21.542-40.093 14.671-74.09 34.79-102.239 60.259-28.84 26.207-50.646 57.06-65.496 92.701-14.718 35.052-22.101 72.538-22.101 112.401 0 72.536 20.667 133.294 61.165 182.704 38.624 47.255 98.346 88.037 179.861 121.291 42.257 17.475 78.715 33.125 109.227 46.994 27.193 12.361 49.294 26.124 66.157 41.751 15.309 14.186 26.497 30.584 33.63 49.258 7.721 20.214 11.16 45.69 11.16 76.402 0 28.021-4.251 51.787-13.591 71.219-8.832 18.374-20.171 33.178-34.523 44.219-14.787 11.374-31.193 19.591-49.393 24.466-19.68 5.359-39.14 7.993-58.69 7.993-29.359 0-54.387-3.407-75.182-10.747-20.112-7.013-37.144-16.144-51.259-27.486-13.618-11.009-24.971-23.766-33.744-38.279-9.64-15.8-17.272-31.924-23.032-48.408l-10.965-31.376-161.669 60.585 10.734 30.124c10.191 28.601 24.197 56.228 42.059 82.748 18.208 27.144 41.322 51.369 69.525 72.745 27.695 21.075 60.904 38.218 99.481 51.041 37.777 12.664 82.004 19.159 132.552 19.159 49.998 0 95.818-8.321 137.611-24.622 42.228-16.471 78.436-38.992 108.835-67.291 30.719-28.597 54.631-62.103 71.834-100.642 17.263-38.56 25.923-79.392 25.923-122.248 0-54.339-8.368-100.37-24.208-138.32-16.29-38.759-38.252-71.661-65.948-98.797-26.965-26.418-58.269-48.835-93.858-67.175-33.655-17.241-69.196-33.11-106.593-47.533-35.934-13.429-65.822-26.601-89.948-39.525-22.153-11.868-40.009-24.21-53.547-37.309-11.429-11.13-19.83-23.678-24.718-37.664-5.413-15.49-7.98-33.423-7.98-53.577 0-40.883 11.293-71.522 37.086-90.539 28.443-20.825 64.985-30.658 109.311-30.658z' fill='%23f1c40f' fill-rule='nonzero'/%3E%3Cpath d='M720 0h18v113h-18zM1458 738v-18h-113v18h113zM720 1345h18v113h-18zM113 738v-18H0v18h113z'/%3E%3C/g%3E%3C/svg%3E"
+    },
+    "dependencies": {}
+  }
+}

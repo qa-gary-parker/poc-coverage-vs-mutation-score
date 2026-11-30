@@ -1,0 +1,294 @@
+12:52:54 (17608) INFO ProjectReader Found 1 of 19 file(s) to be mutated.
+12:52:55 (17608) INFO Instrumenter Instrumented 1 source file(s) with 38 mutant(s)
+12:52:55 (17608) INFO ConcurrencyTokenProvider Creating 13 test runner process(es).
+12:52:55 (17608) INFO DryRunExecutor Starting initial test run (vitest test runner with "perTest" coverage analysis). This may take a while.
+12:52:55 (17608) INFO DryRunExecutor Initial test run succeeded. Ran 4 tests in 0 seconds (net 1.4596239999999057 ms, overhead 92.5403760000001 ms).
+
+All tests/retry.test.ts
+  ✓ shouldRetry > handles retryable statuses [line 6] (killed 1)
+  ~ shouldRetry > handles statuses that are not retryable [line 12] (covered 21)
+  ✓ retryDelay > returns a delay [line 20] (killed 6)
+  ~ retryDelay > handles an attempt out of range [line 26] (covered 9)
+
+[Survived] ConditionalExpression
+src/retry.ts:11:7
+-     if (status === 408 || status === 429) return true;
++     if (true) return true;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] ConditionalExpression
+src/retry.ts:11:7
+-     if (status === 408 || status === 429) return true;
++     if (false) return true;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] ConditionalExpression
+src/retry.ts:11:7
+-     if (status === 408 || status === 429) return true;
++     if (false || status === 429) return true;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] LogicalOperator
+src/retry.ts:11:7
+-     if (status === 408 || status === 429) return true;
++     if (status === 408 && status === 429) return true;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] EqualityOperator
+src/retry.ts:11:7
+-     if (status === 408 || status === 429) return true;
++     if (status !== 408 || status === 429) return true;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] ConditionalExpression
+src/retry.ts:11:25
+-     if (status === 408 || status === 429) return true;
++     if (status === 408 || false) return true;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] EqualityOperator
+src/retry.ts:11:25
+-     if (status === 408 || status === 429) return true;
++     if (status === 408 || status !== 429) return true;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] BooleanLiteral
+src/retry.ts:11:48
+-     if (status === 408 || status === 429) return true;
++     if (status === 408 || status === 429) return false;
+Tests ran:
+    shouldRetry > handles retryable statuses
+
+
+[Survived] ConditionalExpression
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return false;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] ConditionalExpression
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return true;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] LogicalOperator
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 && status < 600 || status !== 501;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] ConditionalExpression
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return true && status !== 501;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] LogicalOperator
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 || status < 600 && status !== 501;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] EqualityOperator
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return status < 500 && status < 600 && status !== 501;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] ConditionalExpression
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return true && status < 600 && status !== 501;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] ConditionalExpression
+src/retry.ts:12:27
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 && true && status !== 501;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] EqualityOperator
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return status > 500 && status < 600 && status !== 501;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] EqualityOperator
+src/retry.ts:12:27
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 && status <= 600 && status !== 501;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] EqualityOperator
+src/retry.ts:12:27
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 && status >= 600 && status !== 501;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] ConditionalExpression
+src/retry.ts:12:43
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 && status < 600 && true;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] EqualityOperator
+src/retry.ts:12:43
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 && status < 600 && status === 501;
+Tests ran:
+    shouldRetry > handles retryable statuses
+    shouldRetry > handles statuses that are not retryable
+
+
+[Survived] ConditionalExpression
+src/retry.ts:17:7
+-     if (attempt < 1 || attempt > options.maxAttempts) {
++     if (false) {
+Tests ran:
+    retryDelay > returns a delay
+    retryDelay > handles an attempt out of range
+
+
+[Survived] ConditionalExpression
+src/retry.ts:17:7
+-     if (attempt < 1 || attempt > options.maxAttempts) {
++     if (false || attempt > options.maxAttempts) {
+Tests ran:
+    retryDelay > returns a delay
+    retryDelay > handles an attempt out of range
+
+
+[Survived] LogicalOperator
+src/retry.ts:17:7
+-     if (attempt < 1 || attempt > options.maxAttempts) {
++     if (attempt < 1 && attempt > options.maxAttempts) {
+Tests ran:
+    retryDelay > returns a delay
+    retryDelay > handles an attempt out of range
+
+
+[Survived] ConditionalExpression
+src/retry.ts:17:22
+-     if (attempt < 1 || attempt > options.maxAttempts) {
++     if (attempt < 1 || false) {
+Tests ran:
+    retryDelay > returns a delay
+
+
+[Survived] BlockStatement
+src/retry.ts:17:53
+-     if (attempt < 1 || attempt > options.maxAttempts) {
+-       throw new RangeError(`attempt must be between 1 and ${options.maxAttempts}, got ${attempt}`);
+-     }
++     if (attempt < 1 || attempt > options.maxAttempts) {}
+Tests ran:
+    retryDelay > handles an attempt out of range
+
+
+[Survived] StringLiteral
+src/retry.ts:18:26
+-       throw new RangeError(`attempt must be between 1 and ${options.maxAttempts}, got ${attempt}`);
++       throw new RangeError(``);
+Tests ran:
+    retryDelay > handles an attempt out of range
+
+
+[Survived] ArithmeticOperator
+src/retry.ts:20:42
+-     return Math.min(options.baseMs * 2 ** (attempt - 1), options.maxMs);
++     return Math.min(options.baseMs * 2 ** (attempt + 1), options.maxMs);
+Tests ran:
+    retryDelay > returns a delay
+
+
+[Survived] MethodExpression
+src/retry.ts:20:10
+-     return Math.min(options.baseMs * 2 ** (attempt - 1), options.maxMs);
++     return Math.max(options.baseMs * 2 ** (attempt - 1), options.maxMs);
+Tests ran:
+    retryDelay > returns a delay
+
+
+[Survived] ArithmeticOperator
+src/retry.ts:20:19
+-     return Math.min(options.baseMs * 2 ** (attempt - 1), options.maxMs);
++     return Math.min(options.baseMs / 2 ** (attempt - 1), options.maxMs);
+Tests ran:
+    retryDelay > returns a delay
+
+
+[Survived] ObjectLiteral
+src/retry.ts:7:39
+-   export const DEFAULTS: RetryOptions = { baseMs: 100, maxMs: 2000, maxAttempts: 5 };
++   export const DEFAULTS: RetryOptions = {};
+Ran all tests for this mutant.
+
+Ran 1.68 tests per mutant on average.
+----------|------------------|----------|-----------|------------|----------|----------|
+          | % Mutation score |          |           |            |          |          |
+File      |  total | covered | # killed | # timeout | # survived | # no cov | # errors |
+----------|--------|---------|----------|-----------|------------|----------|----------|
+All files |  18.42 |   18.42 |        7 |         0 |         31 |        0 |        0 |
+ retry.ts |  18.42 |   18.42 |        7 |         0 |         31 |        0 |        0 |
+----------|--------|---------|----------|-----------|------------|----------|----------|
+12:52:56 (17608) INFO JsonReporter Your report can be found at: file://./reports/runs-only/mutation.json
+12:52:56 (17608) INFO HtmlReporter Your report can be found at: file://./reports/runs-only/mutation.html
+12:52:56 (17608) INFO MutationTestExecutor Done in 1 second.

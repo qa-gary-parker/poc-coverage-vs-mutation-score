@@ -1,0 +1,36 @@
+12:53:07 (20381) INFO ProjectReader Found 1 of 31 file(s) to be mutated.
+12:53:07 (20381) INFO Instrumenter Instrumented 1 source file(s) with 38 mutant(s)
+12:53:07 (20381) INFO ConcurrencyTokenProvider Creating 13 test runner process(es).
+12:53:08 (20381) INFO DryRunExecutor Starting initial test run (vitest test runner with "perTest" coverage analysis). This may take a while.
+12:53:08 (20381) INFO DryRunExecutor Initial test run succeeded. Ran 17 tests in 0 seconds (net 2.3792890000000284 ms, overhead 101.62071099999997 ms).
+
+All tests/retry.test.ts
+  ✓ shouldRetry > retries 408 [line 6] (killed 6)
+  ✓ shouldRetry > retries 429 [line 6] (killed 2)
+  ✓ shouldRetry > retries 500 [line 6] (killed 5)
+  ~ shouldRetry > retries 503 [line 6] (covered 21)
+  ~ shouldRetry > retries 599 [line 6] (covered 21)
+  ✓ shouldRetry > does not retry 200 [line 10] (killed 6)
+  ~ shouldRetry > does not retry 404 [line 10] (covered 16)
+  ~ shouldRetry > does not retry 407 [line 10] (covered 16)
+  ~ shouldRetry > does not retry 409 [line 10] (covered 16)
+  ~ shouldRetry > does not retry 428 [line 10] (covered 16)
+  ~ shouldRetry > does not retry 430 [line 10] (covered 16)
+  ~ shouldRetry > does not retry 499 [line 10] (covered 16)
+  ✓ shouldRetry > does not retry 501 [line 10] (killed 1)
+  ✓ shouldRetry > does not retry 600 [line 10] (killed 2)
+  ✓ retryDelay > doubles the delay on each attempt [line 16] (killed 9)
+  ✓ retryDelay > caps the delay at maxMs [line 20] (killed 1)
+  ✓ retryDelay > rejects an attempt out of range, with the range in the message [line 26] (killed 6)
+
+Ran 2.42 tests per mutant on average.
+----------|------------------|----------|-----------|------------|----------|----------|
+          | % Mutation score |          |           |            |          |          |
+File      |  total | covered | # killed | # timeout | # survived | # no cov | # errors |
+----------|--------|---------|----------|-----------|------------|----------|----------|
+All files | 100.00 |  100.00 |       38 |         0 |          0 |        0 |        0 |
+ retry.ts | 100.00 |  100.00 |       38 |         0 |          0 |        0 |        0 |
+----------|--------|---------|----------|-----------|------------|----------|----------|
+12:53:09 (20381) INFO JsonReporter Your report can be found at: file://./reports/exact-values/mutation.json
+12:53:09 (20381) INFO HtmlReporter Your report can be found at: file://./reports/exact-values/mutation.html
+12:53:09 (20381) INFO MutationTestExecutor Done in 1 second.

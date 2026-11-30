@@ -1,0 +1,397 @@
+{
+  "runs": 2,
+  "suites": {
+    "runs-only": {
+      "tests": 4,
+      "coverage": {
+        "lines": 100,
+        "statements": 100,
+        "branches": 100,
+        "functions": 100
+      },
+      "mutation": {
+        "score": 18.42,
+        "total": 38,
+        "killed": 7,
+        "timeout": 0,
+        "survived": 31,
+        "noCoverage": 0,
+        "survivors": [
+          {
+            "line": 7,
+            "column": 39,
+            "mutator": "ObjectLiteral",
+            "replacement": "{}"
+          },
+          {
+            "line": 11,
+            "column": 7,
+            "mutator": "ConditionalExpression",
+            "replacement": "false"
+          },
+          {
+            "line": 11,
+            "column": 7,
+            "mutator": "ConditionalExpression",
+            "replacement": "false"
+          },
+          {
+            "line": 11,
+            "column": 7,
+            "mutator": "ConditionalExpression",
+            "replacement": "true"
+          },
+          {
+            "line": 11,
+            "column": 7,
+            "mutator": "EqualityOperator",
+            "replacement": "status !== 408"
+          },
+          {
+            "line": 11,
+            "column": 7,
+            "mutator": "LogicalOperator",
+            "replacement": "status === 408 && status === 429"
+          },
+          {
+            "line": 11,
+            "column": 25,
+            "mutator": "ConditionalExpression",
+            "replacement": "false"
+          },
+          {
+            "line": 11,
+            "column": 25,
+            "mutator": "EqualityOperator",
+            "replacement": "status !== 429"
+          },
+          {
+            "line": 11,
+            "column": 48,
+            "mutator": "BooleanLiteral",
+            "replacement": "false"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "ConditionalExpression",
+            "replacement": "false"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "ConditionalExpression",
+            "replacement": "true"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "ConditionalExpression",
+            "replacement": "true"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "ConditionalExpression",
+            "replacement": "true"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "EqualityOperator",
+            "replacement": "status < 500"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "EqualityOperator",
+            "replacement": "status > 500"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "LogicalOperator",
+            "replacement": "status >= 500 && status < 600 || status !== 501"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "LogicalOperator",
+            "replacement": "status >= 500 || status < 600"
+          },
+          {
+            "line": 12,
+            "column": 27,
+            "mutator": "ConditionalExpression",
+            "replacement": "true"
+          },
+          {
+            "line": 12,
+            "column": 27,
+            "mutator": "EqualityOperator",
+            "replacement": "status <= 600"
+          },
+          {
+            "line": 12,
+            "column": 27,
+            "mutator": "EqualityOperator",
+            "replacement": "status >= 600"
+          },
+          {
+            "line": 12,
+            "column": 43,
+            "mutator": "ConditionalExpression",
+            "replacement": "true"
+          },
+          {
+            "line": 12,
+            "column": 43,
+            "mutator": "EqualityOperator",
+            "replacement": "status === 501"
+          },
+          {
+            "line": 17,
+            "column": 7,
+            "mutator": "ConditionalExpression",
+            "replacement": "false"
+          },
+          {
+            "line": 17,
+            "column": 7,
+            "mutator": "ConditionalExpression",
+            "replacement": "false"
+          },
+          {
+            "line": 17,
+            "column": 7,
+            "mutator": "LogicalOperator",
+            "replacement": "attempt < 1 && attempt > options.maxAttempts"
+          },
+          {
+            "line": 17,
+            "column": 22,
+            "mutator": "ConditionalExpression",
+            "replacement": "false"
+          },
+          {
+            "line": 17,
+            "column": 53,
+            "mutator": "BlockStatement",
+            "replacement": "{}"
+          },
+          {
+            "line": 18,
+            "column": 26,
+            "mutator": "StringLiteral",
+            "replacement": "``"
+          },
+          {
+            "line": 20,
+            "column": 10,
+            "mutator": "MethodExpression",
+            "replacement": "Math.max(options.baseMs * 2 ** (attempt - 1), options.maxMs)"
+          },
+          {
+            "line": 20,
+            "column": 19,
+            "mutator": "ArithmeticOperator",
+            "replacement": "options.baseMs / 2 ** (attempt - 1)"
+          },
+          {
+            "line": 20,
+            "column": 42,
+            "mutator": "ArithmeticOperator",
+            "replacement": "attempt + 1"
+          }
+        ]
+      }
+    },
+    "type-checks": {
+      "tests": 3,
+      "coverage": {
+        "lines": 100,
+        "statements": 100,
+        "branches": 100,
+        "functions": 100
+      },
+      "mutation": {
+        "score": 34.21,
+        "total": 38,
+        "killed": 13,
+        "timeout": 0,
+        "survived": 25,
+        "noCoverage": 0,
+        "survivors": [
+          {
+            "line": 11,
+            "column": 7,
+            "mutator": "ConditionalExpression",
+            "replacement": "false"
+          },
+          {
+            "line": 11,
+            "column": 7,
+            "mutator": "ConditionalExpression",
+            "replacement": "false"
+          },
+          {
+            "line": 11,
+            "column": 7,
+            "mutator": "ConditionalExpression",
+            "replacement": "true"
+          },
+          {
+            "line": 11,
+            "column": 7,
+            "mutator": "EqualityOperator",
+            "replacement": "status !== 408"
+          },
+          {
+            "line": 11,
+            "column": 7,
+            "mutator": "LogicalOperator",
+            "replacement": "status === 408 && status === 429"
+          },
+          {
+            "line": 11,
+            "column": 25,
+            "mutator": "ConditionalExpression",
+            "replacement": "false"
+          },
+          {
+            "line": 11,
+            "column": 25,
+            "mutator": "EqualityOperator",
+            "replacement": "status !== 429"
+          },
+          {
+            "line": 11,
+            "column": 48,
+            "mutator": "BooleanLiteral",
+            "replacement": "false"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "ConditionalExpression",
+            "replacement": "false"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "ConditionalExpression",
+            "replacement": "true"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "ConditionalExpression",
+            "replacement": "true"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "ConditionalExpression",
+            "replacement": "true"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "EqualityOperator",
+            "replacement": "status < 500"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "EqualityOperator",
+            "replacement": "status > 500"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "LogicalOperator",
+            "replacement": "status >= 500 && status < 600 || status !== 501"
+          },
+          {
+            "line": 12,
+            "column": 10,
+            "mutator": "LogicalOperator",
+            "replacement": "status >= 500 || status < 600"
+          },
+          {
+            "line": 12,
+            "column": 27,
+            "mutator": "ConditionalExpression",
+            "replacement": "true"
+          },
+          {
+            "line": 12,
+            "column": 27,
+            "mutator": "EqualityOperator",
+            "replacement": "status <= 600"
+          },
+          {
+            "line": 12,
+            "column": 27,
+            "mutator": "EqualityOperator",
+            "replacement": "status >= 600"
+          },
+          {
+            "line": 12,
+            "column": 43,
+            "mutator": "ConditionalExpression",
+            "replacement": "true"
+          },
+          {
+            "line": 12,
+            "column": 43,
+            "mutator": "EqualityOperator",
+            "replacement": "status === 501"
+          },
+          {
+            "line": 18,
+            "column": 26,
+            "mutator": "StringLiteral",
+            "replacement": "``"
+          },
+          {
+            "line": 20,
+            "column": 10,
+            "mutator": "MethodExpression",
+            "replacement": "Math.max(options.baseMs * 2 ** (attempt - 1), options.maxMs)"
+          },
+          {
+            "line": 20,
+            "column": 19,
+            "mutator": "ArithmeticOperator",
+            "replacement": "options.baseMs / 2 ** (attempt - 1)"
+          },
+          {
+            "line": 20,
+            "column": 42,
+            "mutator": "ArithmeticOperator",
+            "replacement": "attempt + 1"
+          }
+        ]
+      }
+    },
+    "exact-values": {
+      "tests": 17,
+      "coverage": {
+        "lines": 100,
+        "statements": 100,
+        "branches": 100,
+        "functions": 100
+      },
+      "mutation": {
+        "score": 100,
+        "total": 38,
+        "killed": 38,
+        "timeout": 0,
+        "survived": 0,
+        "noCoverage": 0,
+        "survivors": []
+      }
+    }
+  }
+}

@@ -1,0 +1,222 @@
+12:53:00 (18773) INFO ProjectReader Found 1 of 25 file(s) to be mutated.
+12:53:00 (18773) INFO Instrumenter Instrumented 1 source file(s) with 38 mutant(s)
+12:53:01 (18773) INFO ConcurrencyTokenProvider Creating 13 test runner process(es).
+12:53:01 (18773) INFO DryRunExecutor Starting initial test run (vitest test runner with "perTest" coverage analysis). This may take a while.
+12:53:01 (18773) INFO DryRunExecutor Initial test run succeeded. Ran 3 tests in 0 seconds (net 1.7769999999999868 ms, overhead 194.223 ms).
+
+All tests/retry.test.ts
+  ✓ shouldRetry > returns a boolean [line 6] (killed 1)
+  ✓ retryDelay > returns a positive number [line 14] (killed 7)
+  ✓ retryDelay > throws on an attempt out of range [line 20] (killed 5)
+
+[Survived] ConditionalExpression
+src/retry.ts:11:7
+-     if (status === 408 || status === 429) return true;
++     if (true) return true;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] LogicalOperator
+src/retry.ts:11:7
+-     if (status === 408 || status === 429) return true;
++     if (status === 408 && status === 429) return true;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] ConditionalExpression
+src/retry.ts:11:7
+-     if (status === 408 || status === 429) return true;
++     if (false) return true;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] ConditionalExpression
+src/retry.ts:11:7
+-     if (status === 408 || status === 429) return true;
++     if (false || status === 429) return true;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] EqualityOperator
+src/retry.ts:11:7
+-     if (status === 408 || status === 429) return true;
++     if (status !== 408 || status === 429) return true;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] ConditionalExpression
+src/retry.ts:11:25
+-     if (status === 408 || status === 429) return true;
++     if (status === 408 || false) return true;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] EqualityOperator
+src/retry.ts:11:25
+-     if (status === 408 || status === 429) return true;
++     if (status === 408 || status !== 429) return true;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] BooleanLiteral
+src/retry.ts:11:48
+-     if (status === 408 || status === 429) return true;
++     if (status === 408 || status === 429) return false;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] ConditionalExpression
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return true;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] ConditionalExpression
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return false;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] LogicalOperator
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 && status < 600 || status !== 501;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] ConditionalExpression
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return true && status !== 501;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] LogicalOperator
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 || status < 600 && status !== 501;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] EqualityOperator
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return status < 500 && status < 600 && status !== 501;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] ConditionalExpression
+src/retry.ts:12:27
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 && true && status !== 501;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] EqualityOperator
+src/retry.ts:12:27
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 && status <= 600 && status !== 501;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] ConditionalExpression
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return true && status < 600 && status !== 501;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] EqualityOperator
+src/retry.ts:12:10
+-     return status >= 500 && status < 600 && status !== 501;
++     return status > 500 && status < 600 && status !== 501;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] EqualityOperator
+src/retry.ts:12:27
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 && status >= 600 && status !== 501;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] ConditionalExpression
+src/retry.ts:12:43
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 && status < 600 && true;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] EqualityOperator
+src/retry.ts:12:43
+-     return status >= 500 && status < 600 && status !== 501;
++     return status >= 500 && status < 600 && status === 501;
+Tests ran:
+    shouldRetry > returns a boolean
+
+
+[Survived] StringLiteral
+src/retry.ts:18:26
+-       throw new RangeError(`attempt must be between 1 and ${options.maxAttempts}, got ${attempt}`);
++       throw new RangeError(``);
+Tests ran:
+    retryDelay > throws on an attempt out of range
+
+
+[Survived] MethodExpression
+src/retry.ts:20:10
+-     return Math.min(options.baseMs * 2 ** (attempt - 1), options.maxMs);
++     return Math.max(options.baseMs * 2 ** (attempt - 1), options.maxMs);
+Tests ran:
+    retryDelay > returns a positive number
+
+
+[Survived] ArithmeticOperator
+src/retry.ts:20:19
+-     return Math.min(options.baseMs * 2 ** (attempt - 1), options.maxMs);
++     return Math.min(options.baseMs / 2 ** (attempt - 1), options.maxMs);
+Tests ran:
+    retryDelay > returns a positive number
+
+
+[Survived] ArithmeticOperator
+src/retry.ts:20:42
+-     return Math.min(options.baseMs * 2 ** (attempt - 1), options.maxMs);
++     return Math.min(options.baseMs * 2 ** (attempt + 1), options.maxMs);
+Tests ran:
+    retryDelay > returns a positive number
+
+
+Ran 1.13 tests per mutant on average.
+----------|------------------|----------|-----------|------------|----------|----------|
+          | % Mutation score |          |           |            |          |          |
+File      |  total | covered | # killed | # timeout | # survived | # no cov | # errors |
+----------|--------|---------|----------|-----------|------------|----------|----------|
+All files |  34.21 |   34.21 |       13 |         0 |         25 |        0 |        0 |
+ retry.ts |  34.21 |   34.21 |       13 |         0 |         25 |        0 |        0 |
+----------|--------|---------|----------|-----------|------------|----------|----------|
+12:53:02 (18773) INFO JsonReporter Your report can be found at: file://./reports/type-checks/mutation.json
+12:53:02 (18773) INFO HtmlReporter Your report can be found at: file://./reports/type-checks/mutation.html
+12:53:02 (18773) INFO MutationTestExecutor Done in 2 seconds.
