@@ -964,6 +964,13 @@ test('record the walkthrough', async ({ browser }, testInfo) => {
   const cues: { at: number; wav: string; say: string }[] = [];
   const chapters: string[] = [];
   let chapter = 0;
+  // A system sleep freezes the take but not the clock, which leaves a silent gap in the video: fail the take instead
+  let tick = Date.now();
+  let stalled = 0;
+  const watch = setInterval(() => { stalled = Math.max(stalled, Date.now() - tick); tick = Date.now(); }, 250).unref();
+  const noStall = (where: string) => {
+    if (stalled > 10000) throw new Error(`the take stalled ${(stalled / 1000).toFixed(1)} s at ${where} (system sleep?): record again`);
+  };
   if (FAST) {
     fs.rmSync(path.join(outDir, 'frames'), { recursive: true, force: true });
     fs.mkdirSync(path.join(outDir, 'frames'), { recursive: true });
@@ -982,6 +989,7 @@ test('record the walkthrough', async ({ browser }, testInfo) => {
     await step.act?.(S, page);
     const gap = HQ ? (steps[i + 1]?.ch || i === steps.length - 1 ? GAP_OUT : GAP_IN) : GAP;
     await page.waitForTimeout(Math.max(HOLD, lines[i].seconds * 1000 + gap - (Date.now() - began)));
+    noStall(`step ${i + 1}`);
     if (FAST) {
       await page.waitForTimeout(1000);
       await page.screenshot({ path: path.join(outDir, 'frames', `${String(i + 1).padStart(2, '0')}.png`) });
@@ -998,6 +1006,8 @@ test('record the walkthrough', async ({ browser }, testInfo) => {
     return;
   }
   await page.waitForTimeout(END_SECONDS * 1000);
+  noStall('the end card');
+  clearInterval(watch);
   const length = at();
 
   const webm = path.join(outDir, 'walkthrough.webm');
