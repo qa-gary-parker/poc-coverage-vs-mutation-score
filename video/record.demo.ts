@@ -1043,16 +1043,19 @@ test('record the walkthrough', async ({ browser }, testInfo) => {
     '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-t', length.toFixed(3), '-movflags', '+faststart', path.join(outDir, 'walkthrough.mp4')]);
   if (HQ) {
     const LIMIT = 'alimiter=limit=0.5:attack=3:release=60:level=false';
-    // Second loudness pass: measure the mix, then apply linear gain to exactly -14 LUFS / -1 dBTP.
+    // Loudness passes: measure the mix, then apply linear gain to -14 LUFS / -1 dBTP.
+    // One pass can leave the AAC true peak above -0.9 dBFS; a second pass brings it under.
     const mp4 = path.join(outDir, 'walkthrough.mp4');
     const tmp = path.join(outDir, 'walkthrough.pre-loudnorm.mp4');
-    fs.renameSync(mp4, tmp);
-    const err = spawnSync('ffmpeg', ['-hide_banner', '-i', tmp, '-af', `${LIMIT},loudnorm=I=-14:TP=-1:LRA=11:print_format=json`, '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
-    const m = JSON.parse(err.slice(err.lastIndexOf('{'), err.lastIndexOf('}') + 1));
-    execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', tmp, '-c:v', 'copy', '-af',
-      `${LIMIT},loudnorm=I=-14:TP=-1:LRA=11:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:offset=${m.target_offset}:linear=true,aresample=48000`,
-      '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', mp4]);
-    fs.rmSync(tmp);
+    for (let pass = 0; pass < 2; pass++) {
+      fs.renameSync(mp4, tmp);
+      const err = spawnSync('ffmpeg', ['-hide_banner', '-i', tmp, '-af', `${LIMIT},loudnorm=I=-14:TP=-1:LRA=11:print_format=json`, '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
+      const m = JSON.parse(err.slice(err.lastIndexOf('{'), err.lastIndexOf('}') + 1));
+      execFileSync('ffmpeg', ['-loglevel', 'error', '-y', '-i', tmp, '-c:v', 'copy', '-af',
+        `${LIMIT},loudnorm=I=-14:TP=-1:LRA=11:measured_I=${m.input_i}:measured_TP=${m.input_tp}:measured_LRA=${m.input_lra}:measured_thresh=${m.input_thresh}:offset=${m.target_offset}:linear=true,aresample=48000`,
+        '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', mp4]);
+      fs.rmSync(tmp);
+    }
   }
   console.log(`walkthrough.mp4 ${length.toFixed(1)} s, ${cues.length} lines, ${lines.reduce((a, l) => a + l.seconds, 0).toFixed(1)} s of speech`);
   console.log(chapters.join('\n'));
