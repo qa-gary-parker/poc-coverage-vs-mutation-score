@@ -46,3 +46,12 @@ SUITE=type-checks npx stryker run
 - Tools: Vitest 5.1.2 with `@vitest/coverage-v8` 5.1.2, StrykerJS 10.1.1 with the Vitest runner, Node v24.14.1, macOS (Darwin 24.6.0, arm64), as recorded in `results/env.json`.
 - Stryker uses its default mutators and `perTest` coverage analysis. Mutation score = (killed + timeout) / (killed + timeout + survived + no coverage).
 - Each suite ran under Stryker twice with the same status for every mutant.
+
+<!-- links:start -->
+## Links
+
+- Write-up: [100% Coverage, 18% Mutation Score: What Coverage Doesn't Check](https://garyparker.dev/blog/coverage-vs-mutation-score)
+- Video: [youtu.be/SkxF6BPdc2Y](https://youtu.be/SkxF6BPdc2Y)
+- More experiments: [garyparker.dev/measured](https://garyparker.dev/measured)
+- Newsletter: [garyparker.dev/newsletter](https://garyparker.dev/newsletter)
+<!-- links:end -->
